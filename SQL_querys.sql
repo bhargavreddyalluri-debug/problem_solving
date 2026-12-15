@@ -67,3 +67,6 @@ select department ,avg(marks) as Avg_marks from Students group by department ord
  
  
 select count(*) from Students where age>20
+
+insert into Students values 
+(9, 'raju', 22, 'EEE', 75);
